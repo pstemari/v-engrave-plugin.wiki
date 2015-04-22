@@ -1,0 +1,4 @@
+  * Be sure to convert nested polylines into regions before defining your MOP. Otherwise the polylines will each be treated independently.
+  * V-Carving outside items (for instance to produce raised text) is possible by drawing a border around the text and then again converting the border and all interior items to a REGION.
+  * For faster calculations set the Step Size to a relatively large number to start and then make the number smaller to refine the cut path before generating the G-code.
+  * The current code does *not* implement multiple pass cutting. Don't try to cut anything deeper than your cutter can handle in a single pass.
