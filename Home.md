@@ -4,13 +4,19 @@ vertical milling machine.
 This plugin analyzes letter outlines, for example from TrueType fonts, and computes a 3D path to engrave those letters, using the depth of the cutter
 to control the stroke width and cut features such as serifs.
 
-# Download and installation #
+## Download and installation
 
 The current version can be downloaded from [Google Cloud Storage](https://v-engrave-plugin.storage.googleapis.com/v-engrave-plugin-latest.zip). A listing of the available versions is at [Downloads](Downloads).
 
 To install, unzip the download, close CamBam if you have it open, and copy the file VEngrave\_Plugin.dll to the CamBam plugins directory. Restart CamBam, and the V-Engrave operation will appear in the Machining menu.  The V-Engrave operation works with text, regions, and closed polylines.
 
-# Notes #
+## Links
+*     [Latest Release](https://v-engrave-plugin.storage.googleapis.com/v-engrave-plugin-latest.zip)
+*     [CamBam](http://www.cambam.info/)
+*     [User group](http://groups.google.com/group/v-engrave-plugin-users)
+*     [Developers](http://groups.google.com/group/v-engrave-plugin-devl)
+
+## Notes
 
 See http://www.cambam.info/ for more info on CamBam. You will need a licensed copy of CamBam to use this plugin.
 
